@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LiveFlow</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <header class="todo-header">
+        <div class="container">
+            <div class="todo-logo">
+                <div class="todo-left" id="todo-left">
+                    <i class="fas fa-bars" id="fa-bars"></i>
+                </div>
+                <h2 class="todo-letter" id="todo-letter">
+                    lifeflow<br>
+                    <span>plan&focus&achieve</span>
+                </h2>
+                <input type="text" id="search-input" placeholder="QIDIRISH...">
+                <div class="todo-search" id="todo-search">
+                    <i class="fas fa-search" id="fa-search"></i>
+                    <i class="fas fa-times hidden" id="fa-times"></i>
+                </div>
+            </div>
+        </div>
+    </header>
+    <aside class="aside-main closed" id="aside-main">
+            <div class="aside-left">
+                <div class="aside-img">
+                    <img src="photos/Gemini_Generated_Image_2awtjb2awtjb2awt.jpg" alt="">
+                </div>
+                <i class="fas fa-times" id="aside-x"></i>
+                <div class="aside-container" id="aside-container">
+                    <hr class="aside-hr">
+                    <h3 class="head-main" id="head-main">
+                        asosiy
+                    </h3>
+                    <h4 class="daily" id="daily">
+                        kunlik rejalar
+                     </h4>
+                    <h4 class="weekend" id="week">
+                        haftali rejalar
+                    </h4>
+                    <h4 class="weekend" id="month">
+                        oylik rejalar
+                    </h4>
+                    <h4 class="weekend" id="year">
+                        yillik rejalar
+                    </h4>
+                    <h4 class="worker" id="worker">
+                        ish uchun
+                    </h4>
+                    <h4 class="student" id="student">
+                        o'qish uchun
+                    </h4>
+                    <h4 class="sport" id="sport">
+                        sport uchun
+                    </h4>
+                    <div class="plyus" id="plyus">
+                        <i class="fas fa-plus" id="fa-plus"></i>
+                        <input type="text" id="category" class="category">
+                    </div>
+                </div>
+            </div>
+    </aside>
+    <main class="todo-main">
+        <div class="container">
+                    <h2 class="shart">   
+                    </h2> 
+                    <h4 class="vaqt">    
+                    </h4>
+            <div class="todo-main2">
+                <div class="task-list" id="task-list"></div>
+                <div class="todo-backround" id="todo-backround">
+                    <h2 class="todo-letter2">
+                        ish rejalashtirilmagan!
+                  
+                    </h2>
+                </div>
+                <div class="todo-work" id="todo-work">
+                    <div class="todo-icon">
+                        <i class="fas fa-plus"></i>
+                    </div>
+                </div>
+            </div>
+            <div class="todo-main3 hidden" id="todo-main3">
+                <div class="inputs">
+                    <div class="hay">
+                        <p class="hayp">matn kiritish</p>
+                        <input type="text" id="task-name" class="nowadays">
+                    </div>
+                    <div class="time">
+                        <p>vaqti</p>
+                        <input type="time" id="task-time" class="timeoclock">
+                        <input type="date" id="task-date" class="timeoclock hidden">
+                    </div>
+                    <div class="tanlov" id="tanlov">
+                        <p>bildirishnomalar yuborilsinmi</p>
+                        <i class="fas fa-bell hidden" id="fa-bell-on"></i>
+                        <i class="fas fa-bell-slash" id="fa-bell-off"></i>
+                    </div>
+                    <div class="choice">
+                        <p>muhimlik darajasi:</p>
+                        <ul class="todo-ul">
+                            <li class="one">
+                                <input type="radio" name="priority">yuqori
+                            </li>
+                            <li class="two">
+                                <input type="radio" name="priority">o'rta
+                            </li>
+                            <li class="three">
+                                <input type="radio" name="priority">past
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="buttont">
+                        <button class="save-btn" type="button" id="save-btn">saqlash</button>
+                        <button class="close-btn" id="close-btn" type="button">chiqish</button>
+                    </div>
+                    </div>
+            </div>
+        </div>
+    </main>
+    <script src="index.js"></script>
+</body>
+</html>

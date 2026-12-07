@@ -1,0 +1,641 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.todo-header{
+    padding: 10px;
+    background-color: blue;
+    width: 100%;
+}
+
+.container{
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.todo-logo{
+    display: flex;
+    font-size: 15px;
+}
+
+.todo-logo h2{
+    margin-top:-3px;
+}
+
+.todo-left{
+    margin-left: 10px;
+    margin-top: 10px;
+    color: white;
+    cursor: pointer;
+}
+
+.todo-left:hover{
+    color: #c7c5c5;
+}
+
+.todo-letter{
+    text-align: center;
+    flex: 1;
+    font-size: 18px;
+    font-weight: 600;
+    color: white;  
+    text-transform: capitalize;
+    transition: opacity 0.4s ease;
+}
+
+.todo-letter span{
+    font-size: 15px;
+    font-style: italic;
+    font-weight: 300;
+}
+
+.todo-search{
+    color: #958e8e;
+    padding-right: 20px;
+    padding-top: 5px;
+    font-size: 20px;
+    cursor: pointer;
+    margin-left: 30px;
+}
+
+.todo-search:hover{
+    color: white;
+}
+
+#search-input{
+    width: 0;
+    border: none;
+    border-radius: 20px;
+    font-weight: bold;
+    background-color: aqua;
+    cursor: text;
+    opacity: 0;
+    overflow: hidden;
+    margin-left: 30px;
+    transition: opacity 0.3s ease-in-out;
+}
+
+#search-input.active{
+    opacity: 1;
+    padding: 0px 15px;
+    flex: 1;
+}
+
+.active{
+    width: 200px;
+    padding: 0px 15px;
+    opacity: 1;
+}
+
+.letter-hide{
+    opacity: 0;
+    width: 0;
+    flex: 0;
+    overflow: hidden;
+    white-space: nowrap;
+}
+
+
+.todo-main {
+    background-image: url(photos/Gemini_Generated_Image_v9o6bev9o6bev9o6.jpg);
+    width: 100%;
+    min-height: 70vh;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.todo-main2{
+    width: 100%;
+    min-height: 85vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+.todo-backround{
+    font-size: 17px;
+    text-align: center;
+}
+
+.todo-letter2{
+    color: white;
+    font-weight: 400;
+    text-transform: uppercase;
+    margin: 0;
+    cursor: pointer;
+    min-height: 45vh;
+}
+
+.todo-work {
+    color: white;
+    background-color: green;
+    position: absolute;
+    bottom: 20px;
+    right: 20px;
+    width: 50px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.todo-work:hover {
+    background-color: #15c55b;
+}
+
+.todo-main3{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -90%);
+    gap: 20px;
+    width: 90%;
+    border: none;
+    border-radius: 50px;
+    background-image: url(photos/photo_2026-09-19_03-04-26.jpg);
+    max-width: 500px;
+    padding-top: 70px;
+    padding-bottom: 50px;
+    min-height: auto;
+    z-index: 100;
+}
+
+.hidden{
+    display: none;
+}
+
+.inputs{
+    border: none;
+}
+
+.inputs input::placeholder{
+    color: white;
+    outline: none;
+    text-transform: uppercase;
+    font-weight: bold;
+}
+
+.hay input{
+    padding: 20px 80px;
+    border-radius: 10px;
+    margin-bottom: 30px;
+    background: linear-gradient(90deg, #1e3a8a, #2563eb, #0ea5e9);
+}
+
+.hayp{
+    text-align: center;
+    font-weight: bold;
+}
+
+.time input{
+    padding: 20px 127px;
+    border-radius: 10px;
+    margin-bottom: 30px;
+    background: linear-gradient(90deg, #1e3a8a, #2563eb, #0ea5e9)
+}
+
+.time p{
+    margin-bottom: 10px;
+    color: black;
+    text-align: center;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.tanlov{
+    background: linear-gradient(90deg, #1e3a8a, #2563eb, #0ea5e9);
+    color: white;
+    padding: 10px;
+    border-radius: 10px;
+    text-transform: uppercase;
+}
+
+.fa-bell, .fa-bell-slash{
+    color: #ea580c;
+    margin-top: 10px;
+}
+
+.choice{
+    margin-top: 20px;
+    padding: 20px 70px;
+    border-radius: 10px;
+    margin-bottom: 30px;
+    background: linear-gradient(90deg, #1e3a8a, #2563eb, #0ea5e9);
+}
+
+.choice p{
+    color: white;
+    font-size: 20px;
+    margin-bottom: 10px;
+    text-transform: capitalize;
+}
+
+.todo-ul{
+    text-transform: capitalize;
+    list-style: none;
+    font-size: 18px;
+    font-weight: bolder;
+}
+
+.two{
+    color: #f97316;
+}
+
+.three{
+    color: rgb(210, 18, 18);
+}
+
+.one input{
+    margin-right: 10px;
+}
+
+.two input{
+    margin-right: 10px;
+}
+
+.three input{
+    margin-right: 10px;
+}
+
+.buttont button{
+    background-size: 200% auto;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 5%;
+    font-weight: 500;
+    font-size: 14px;
+    cursor: pointer; 
+    transition: all 0.5s ease-in-out;
+    margin-top: 30px;
+    padding: 20px 40px;
+    margin-left: 15px;
+    text-transform: uppercase;
+    font-weight: bold;
+}
+
+.save-btn{
+    background: linear-gradient(to right, #0fcd0f 0%, #1c179d 51%, #1345e6 100%);
+}
+
+.save-btn:hover{
+    background-position: right center;
+}
+
+.close-btn{
+    background: linear-gradient(to right, #1345e6 0%, #ed239f 51%, #1345e6 100%);
+}
+
+.close-btn:hover{
+    background-position: right center;
+}
+
+.minicontainer{
+    padding: 20px 20px;
+    background: linear-gradient(135deg, #7c2d12, #ea580c);
+    width: 280px;
+    border-radius: 10px;
+}
+
+.minicontainer:hover{
+    color: black;
+}
+
+.in-minicontainer{
+   text-transform: uppercase;
+   color: white;
+}
+
+.shart{
+    margin-bottom: 10px;
+}
+
+.vaqt{
+    color: yellow;
+}
+
+.task-list{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 20px;
+    align-self: flex-start;
+    margin-bottom: auto;
+    width: 100%;
+}
+
+.joystick{
+    margin-left: 95%;
+    cursor: pointer;
+    font-size: 20px;
+}
+
+.joystick:hover{
+    color: #0fcd0f;
+}
+
+.aside-main{
+    display: flex;
+    overflow: hidden;
+    position: fixed;
+    z-index: 10;
+    width: 35%;
+    height: 100%;
+    transition: ease-in-out 0.4s;
+}
+
+.aside-left{
+    padding: 20px 80px 10px 20px;
+    text-transform: capitalize;
+    background: linear-gradient(180deg, #7c2d12, #ea580c);
+}
+
+.aside-container{
+    font-size: 20px;
+    line-height: 50px;
+    color: white;
+    letter-spacing: 1px;
+}
+
+.aside-container h4:hover{
+    background-color: #7c2d12;
+    border-radius: 20px;
+}
+
+.aside-container h3:hover{
+    background-color: #7c2d12;
+    padding: 5px;
+    border-radius: 20px;
+}
+
+.aside-container input::placeholder{
+    color: white;
+}
+
+.aside-input{
+    padding: 15px 20px;
+    border: none;
+    background: linear-gradient(180deg, #7c2d12, #ea580c);
+    border-radius: 5px;
+}
+
+.aside-hr{
+    width: 130%;
+    position: relative;
+    right: 20px;
+}
+
+.aside-left i{
+    font-size: 20px;
+    color: white;
+}
+
+.aside-left i:hover{
+   background-color: #0fcd0f; 
+}
+
+.aside-img img{
+    width: 120px;
+    height: 100px;
+    border-radius: 50%;
+    margin-left: 30px;
+    cursor: pointer;
+}
+
+.closed{
+    transform: translateX(-100%);
+}
+
+.task-category{
+    transform: translate(8em);
+    color: rgb(70, 62, 62);
+}
+
+.sozlamalar{
+    margin-right: 70px;
+}
+
+.sozlamalar p{
+    position: relative;
+    bottom: 80px;
+}
+
+#fa-gear{
+    color: #1e1b4b;
+    position: relative;
+    right: 60px;
+    bottom: 30px;
+}
+
+#aside-x{
+    position: relative;
+    bottom: 100px;
+}
+
+#aside-x:hover{
+    background-color: #0fcd0f;
+}
+
+#fa-plus{
+    cursor: pointer;
+    transform: translateX(10.5em);
+}
+
+@media (max-width: 767px) {
+    .todo-header{
+        height: 30px;
+        padding-top: 5px;
+        padding-right: 0;
+    }
+
+   .todo-logo{
+    width: 100%;
+   }
+  
+   .todo-logo h2{
+    font-size: 8px;
+    margin-top: 3px;
+    margin-left: 50px;
+   }
+
+   .todo-left{
+    font-size: 10px;
+    margin-left: 5px;
+   }
+
+   .todo-letter span{
+    font-size: 10px;
+   }
+
+   .todo-search{
+    margin-left: auto;
+    font-size: 12px;
+    margin-top: 3px;
+   }
+
+   .todo-main2{
+    min-height: 85vh;
+    width: 100%;
+   }
+
+   .todo-letter2{
+    font-size: 12px;
+
+   }
+
+   .todo-work{
+    position: absolute;
+    bottom: -40px;
+    right: 20px;
+    width: 30px;
+    height: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+   }
+
+   .category{
+    width: 60%;
+    position: relative;
+    bottom: 15px;
+    right: 25px;
+    
+   }
+
+   .plyus{
+    margin: 0;
+    padding: 0;
+    border: 0;
+   }
+
+   #fa-plus{
+    position: relative;
+    right: 70px;
+    bottom: 12px;
+   }
+
+   .aside-main{
+    width: 50%;
+   }
+
+   .todo-main3{
+    width: 60%;
+    height: 500px;
+    bottom: 100px;
+   }
+
+   .hay{
+    padding: 0;
+    margin: 0;
+    border: 0;
+    text-align: center;
+   }
+
+   .hay input{
+    width: 75%;
+    height: 30px;
+    margin-bottom: 10px;
+   }
+
+   .time{
+    padding: 0;
+    margin: 0;
+    border: 0;
+    text-align: center;
+   }
+
+   .time input{
+    width: 75%;
+    height: 45px;
+    padding: 0;
+
+   }
+
+   .time p{
+    font-size: 12px;
+    margin-bottom: 0;
+   }
+
+   .tanlov{
+    font-size: 12px;
+    width: 75%;
+    height: 55px;
+    padding-left: 10px;
+    margin-left: 30px;
+    border: 0;
+   }
+
+   .fa-bell, .fa-bell-slash{
+    margin-top: 0;
+   }
+
+   .choice{
+    font-size: 12px;
+    width: 75%;
+    height: 100px;
+    margin-left: 30px;
+   }
+
+   .choice p{
+    font-size: 12px;
+    margin: 0;
+    padding: 0;
+   }
+
+   .todo-ul{
+    font-size: 12px;
+   }
+
+   .todo-ul li{
+    display: flex;
+   }
+
+   .buttont{
+    display: flex;
+    flex-direction: column;
+    width:  100%;
+    align-items: center;
+    top: 0;
+    gap: 10px;
+   }
+
+   .buttont button{
+    width: 75%;
+    padding: 0;
+    border: 0;
+    margin: 0;
+    height: 40px;
+   }
+
+   .minicontainer{
+    font-size: 10px;
+    width: 150px;
+    height: 100px;
+   }
+
+   .task-category{
+    font-size: 10px;
+    position: relative;
+    right: 20px;
+   }
+
+   #search-input{
+    margin-right: 10px;
+   }
+
+}
